@@ -151,74 +151,49 @@ function App() {
         </div>
       </header>
 
-            <main id="conteudo">
+      <main id="conteudo">
         {/* INÍCIO */}
-        <section
-          id="inicio"
-          className="hero"
-          style={{
-            position: 'relative',
-            overflow: 'hidden',
-            minHeight: '100vh',
-            display: 'flex',
-            alignItems: 'center',
-          }}
-        >
-          {/* IMAGEM DE FUNDO DO AMANHECER */}
+        <section id="inicio" className="hero">
           <img
-            src="/inicio.jpg"
+            src="/inicio.webp"
             alt="Amanhecer na praia com píer e mar"
-            style={{
-              position: 'absolute',
-              inset: 0,
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              objectPosition: 'center center',
-              zIndex: 0,
-              pointerEvents: 'none',
-            }}
+            className="hero-bg"
           />
 
-          {/* CONTEÚDO ALINHADO À ESQUERDA PARA DEIXAR O PERSONAGEM LIVRE */}
-          <div
-            className="container hero-content"
-            style={{
-              position: 'relative',
-              zIndex: 1,
-              textAlign: 'left',
-              margin: '0 auto',
-            }}
-          >
-            <div
-              style={{
-                maxWidth: '580px',
-                padding: '28px 32px',
-                borderRadius: '20px',
-                backgroundColor: 'rgba(255, 252, 245, 0.55)',
-                backdropFilter: 'blur(6px)',
-              }}
-            >
-              <p className="eyebrow">DATA • TECNOLOGIA • RESOLUÇÃO</p>
+          <div className="container hero-content">
+            <div className="hero-pills">
+              <span className="hero-pill">
+                <span className="hero-pill-dot" />
+                Data
+              </span>
+              <span className="hero-pill">
+                <span className="hero-pill-dot" />
+                Tecnologia
+              </span>
+              <span className="hero-pill">
+                <span className="hero-pill-dot" />
+                Resolução
+              </span>
+            </div>
 
+            <div className="hero-card">
               <h1>
-                Transformando
+                Curiosidade que conecta,
                 <br />
-                perguntas em projetos.
+                tecnologia que
+                <br />
+                transforma.
               </h1>
 
               <p className="hero-description">
-                Explorando dados, tecnologia e ideias através de projetos reais.
+                Para um problema, há sempre uma solução.
               </p>
 
-              <div
-                className="hero-buttons"
-                style={{ justifyContent: 'flex-start' }}
-              >
-                <a href="#projetos" className="btn btn-primary">
+              <div className="hero-buttons">
+                <a href="#projetos" className="btn hero-btn-primary">
                   Ver projetos ↓
                 </a>
-                <a href="#sobre" className="btn btn-outline">
+                <a href="#sobre" className="btn hero-btn-outline">
                   Sobre mim
                 </a>
               </div>
@@ -226,8 +201,8 @@ function App() {
           </div>
         </section>
 
+        {/* SOBRE */}
 
-               {/* SOBRE */}
         <section
           id="sobre"
           className="section section-sand"
