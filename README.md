@@ -2,13 +2,13 @@
 
 Meu portfólio pessoal na web, desenvolvido para reunir meus projetos, estudos e evolução em Desenvolvimento Web e Análise de Dados.
 
-🔗 **Acesse online:** [portf-lio-six-coral.vercel.app](https://vercel.app)
+🔗 **Acesse online:** [portf-lio-six-coral.vercel.app](portf-lio-six-coral.vercel.app)
 
 ## Sobre o projeto
 A ideia deste portfólio gira em torno de **"transformar perguntas em projetos"**. Para representar isso visualmente, dividi a navegação nas fases do dia (amanhecer, meio-dia, entardecer e anoitecer), acompanhando o fluxo de tirar uma ideia do papel até a entrega final:
 
 - **Início & Sobre:** Contexto, curiosidade e quem eu sou.
-- **Projetos:** Aplicações práticas que desenvolvi, como o [Migration Flow Observatory](https://github.com).
+- **Projetos:** Aplicações práticas que desenvolvi, como o [Migration Flow Observatory](https://github.com/yagotec420/Migration-Flow-Observatory).
 - **Stack & Jornada:** Ferramentas que utilizo no dia a dia e minha formação.
 - **Contato:** Canais diretos para networking e oportunidades.
 
@@ -22,7 +22,7 @@ A ideia deste portfólio gira em torno de **"transformar perguntas em projetos"*
 
 ```bash
 # Clone o repositório
-git clone https://github.com
+git clone https://github.com/yagotec420/PORTF-LIO
 
 # Entre na pasta e instale as dependências
 cd PORTF-LIO
