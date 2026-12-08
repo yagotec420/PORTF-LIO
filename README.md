@@ -4,9 +4,9 @@
 
 Bem-vindo ao repositório do meu portfólio pessoal! Desenvolvi este projeto com o objetivo de reunir minha jornada, habilidades técnicas e projetos reais nas áreas de **Desenvolvimento Web**, **Análise de Dados** e **Tecnologia**.
 
-🔗 **Acesse o projeto no ar:** [seu-link-aqui.vercel.app](https://vercel.app)
+🔗 **Acesse o projeto no ar:** [https://portf-lio-six-coral.vercel.app/](https://vercel.app)
 
----
+
 
 ## ✨ Sobre o Projeto
 
