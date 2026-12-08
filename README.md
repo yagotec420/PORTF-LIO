@@ -2,7 +2,7 @@
 
 Meu portfólio pessoal na web, desenvolvido para reunir meus projetos, estudos e evolução em Desenvolvimento Web e Análise de Dados.
 
-🔗 **Acesse online:** [https://vercel.app](portf-lio-six-coral.vercel.app)
+🔗 **Acesse online:** [portf-lio-six-coral.vercel.app](https://vercel.app)
 
 ## Sobre o projeto
 A ideia deste portfólio gira em torno de **"transformar perguntas em projetos"**. Para representar isso visualmente, dividi a navegação nas fases do dia (amanhecer, meio-dia, entardecer e anoitecer), acompanhando o fluxo de tirar uma ideia do papel até a entrega final:
