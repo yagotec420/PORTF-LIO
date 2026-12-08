@@ -2,12 +2,14 @@ import { useEffect, useRef, useState } from 'react'
 import './App.css'
 
 const NAV_ITEMS = [
+  { id: 'inicio', label: 'Início' },
   { id: 'sobre', label: 'Sobre' },
   { id: 'projetos', label: 'Projetos' },
   { id: 'stack', label: 'Stack' },
   { id: 'jornada', label: 'Jornada' },
   { id: 'contato', label: 'Contato' },
 ]
+
 
 const SECTION_IDS = ['inicio', ...NAV_ITEMS.map((item) => item.id)]
 
@@ -152,7 +154,9 @@ function App() {
       </header>
 
       <main id="conteudo">
+
         {/* INÍCIO */}
+        
         <section id="inicio" className="hero">
           <img
             src="/inicio.webp"
@@ -163,35 +167,79 @@ function App() {
           <div className="container hero-content">
             <div className="hero-pills">
               <span className="hero-pill">
-                <span className="hero-pill-dot" />
-                Data
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+                Desenvolvimento
               </span>
+
               <span className="hero-pill">
-                <span className="hero-pill-dot" />
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+                Dados
+              </span>
+
+              <span className="hero-pill">
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
                 Tecnologia
-              </span>
-              <span className="hero-pill">
-                <span className="hero-pill-dot" />
-                Resolução
               </span>
             </div>
 
             <div className="hero-card">
-              <h1>
-                Curiosidade que conecta,
+              <h1 className="hero-title">
+                Curiosidade que conecta.
                 <br />
-                tecnologia que
-                <br />
-                transforma.
+                Tecnologia que <span>transforma.</span>
               </h1>
 
               <p className="hero-description">
-                Para um problema, há sempre uma solução.
+                Ideias ganham vida quando encontram soluções.
+                <br />
+                Desenvolvimento web, análise de dados e tecnologia aplicados a
+                problemas reais.
               </p>
 
               <div className="hero-buttons">
                 <a href="#projetos" className="btn hero-btn-primary">
-                  Ver projetos ↓
+                  Explorar projetos →
                 </a>
                 <a href="#sobre" className="btn hero-btn-outline">
                   Sobre mim
@@ -199,6 +247,14 @@ function App() {
               </div>
             </div>
           </div>
+
+          <a
+            href="#sobre"
+            className="hero-scroll-indicator"
+            aria-label="Rolar para a seção Sobre"
+          >
+            ↓
+          </a>
         </section>
 
         {/* SOBRE */}
